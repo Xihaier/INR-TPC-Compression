@@ -26,8 +26,8 @@ This repository contains the code to reproduce the results presented in the pape
 1. **Clone the repository:**
 
     ```bash
-    git clone https://github.com/yourusername/yourrepositoryname.git
-    cd yourrepositoryname
+    git clone https://github.com/Xihaier/INR-TPC-Compression
+    cd INR-TPC-Compression
     ```
 
 2. **Create and activate the conda environment:**
